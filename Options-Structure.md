@@ -61,7 +61,7 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 |Option|Type|Description|Notes|
 |---|---|---|---|
 |`opt.do.superres`|Boolean|Enable super-resolution|
-|`opt.superres.ix`|integer vector (N img)|Default = []. Index of images to super-resolve|Vector the same length as cell array of images. Number indicates channel (i.e. modality). Examples: [1 1 1] three observations of one channel [1 1 2 2 3 3] two observations each of three channels
+|`opt.superres.ix`|integer vector (N img)|Default = []. Index of images to super-resolve|Vector the same length as cell array of images. Number indicates channel (i.e. modality). Examples: [1 1 1]  specifies three observations of one channel. [1 1 2 2 3 3] specifies two observations each of three channels.
 |`opt.superres.verbose`|Boolean|Enable verbose output from super-resolution|Default = false.|
 
 ## Reslice images
