@@ -16,11 +16,11 @@ Download and unpack the .zip file and add the location to your MATLAB path.
 
 ## Documentation
 
-[Detailed pipeline](DetailedPipeline)
+[Detailed )Pipeline](Detailed-Pipeline)
 
-[Options](Options)
+[Options Structure](Options-Structure)
 
-[Example use cases](ExampleUseCases)
+[Example use cases](Example-Use-Cases)
 
 ## References
 
