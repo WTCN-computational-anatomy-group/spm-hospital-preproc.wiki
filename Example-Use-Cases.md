@@ -1,11 +1,10 @@
-# Example use cases
-
 1. [Multi-channel MRI segmentation](#1-multi-channel-mri-segmentation)
 1. [Image with label mask](#2-image-with-label-mask)
 1. [MRI denoising (requires spm_superres)](#3-mri-denoising-requires-spm_superres)
 1. [Multi-channel MRI super-resolution (requires spm_superres)](#4-multi-channel-mri-super-resolution-requires-spm_superres)
 1. [Changing the voxel size of a bunch of images](#5-changing-the-voxel-size-of-a-bunch-of-images)
 
+[Home](home)
 
 ## 1. Multi-channel MRI segmentation
 
