@@ -16,7 +16,7 @@ Download and unpack the .zip file and add the location to your MATLAB path.
 
 ## Documentation
 
-[Detailed )Pipeline](Detailed-Pipeline)
+[Detailed Pipeline](Detailed-Pipeline)
 
 [Options Structure](Options-Structure)
 
