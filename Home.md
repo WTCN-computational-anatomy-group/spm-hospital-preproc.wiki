@@ -24,7 +24,7 @@ Download and unpack the .zip file and add the location to your MATLAB path.
 
 ## References
 
-1. <a name="ref1></a>Brudfors, M. (2020). 
+1. <a name="ref1"></a>Brudfors, M. (2020). 
 Generative Models for Preprocessing of Hospital Brain Scans.
 Doctoral dissertation, UCL (University College London).
 
