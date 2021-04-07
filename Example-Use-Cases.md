@@ -4,8 +4,6 @@
 1. [Multi-channel MRI super-resolution (requires spm_superres)](#4-multi-channel-mri-super-resolution-requires-spm_superres)
 1. [Changing the voxel size of a bunch of images](#5-changing-the-voxel-size-of-a-bunch-of-images)
 
-[Home](home)
-
 ## 1. Multi-channel MRI segmentation
 
 This MATLAB snippet takes as input MR images of multiple sequences and produces images that have been co-registered and resliced. These images are then segmented using the SPM12 unified segmentation routine and native+template (unmodulated) space GM, WM and CSF segmentations are written to disk.
@@ -51,7 +49,7 @@ RunPreproc(paths, opt);
 
 ## 3. MRI denoising (requires spm_superres)
 
-This MATLAB snippet takes as input an MR image and applies a total variation denoising routine to it [2].
+This MATLAB snippet takes as input an MR image and applies a total variation denoising routine to it [2](home#ref2).
 ```
 % Path to noisy MRI
 paths = 'MRI.nii';
@@ -67,7 +65,7 @@ RunPreproc(paths, opt);
 
 ## 4. Multi-channel MRI super-resolution (requires spm_superres)
 
-This MATLAB snippet takes as input thick-sliced, multi-channel MR images and applies a super-resolution routine to it [2]; producing 1 mm isotropic images on the same grid.
+This MATLAB snippet takes as input thick-sliced, multi-channel MR images and applies a super-resolution routine to it [2](home#ref2); producing 1 mm isotropic images on the same grid.
 ```
 % Paths to thick-sliced MRIs
 paths = {'MRI_T1w.nii', 'MRI_T2w.nii', 'MRI_PDw.nii'};
