@@ -28,7 +28,7 @@ Download and unpack the .zip file and add the location to your MATLAB path.
 Generative Models for Preprocessing of Hospital Brain Scans.
 Doctoral dissertation, UCL (University College London).
 
-2. Brudfors M, Balbastre Y, Nachev P, Ashburner J.
+2. <a name="ref2"></a>Brudfors M, Balbastre Y, Nachev P, Ashburner J.
 MRI Super-Resolution Using Multi-channel Total Variation.
 In Annual Conference on Medical Image Understanding and Analysis
 2018 Jul 9 (pp. 217-228). Springer, Cham.    
