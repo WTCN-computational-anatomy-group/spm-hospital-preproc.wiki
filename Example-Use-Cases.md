@@ -1,5 +1,12 @@
 # Example use cases
 
+1. [Multi-channel MRI segmentation](#1-multi-channel-mri-segmentation)
+1. [Image with label mask](#2-image-with-label-mask)
+1. [MRI denoising (requires spm_superres)](#3-mri-denoising-requires-spm-superres)
+1. [Multi-channel MRI super-resolution (requires spm_superres)](#4-multi-channel-mri-super-resolution-requires-spm-superres)
+1. [Changing the voxel size of a bunch of images](#changing-the-voxel-size-of-a-bunch-of-images)
+
+
 ## 1. Multi-channel MRI segmentation
 
 This MATLAB snippet takes as input MR images of multiple sequences and produces images that have been co-registered and resliced. These images are then segmented using the SPM12 unified segmentation routine and native+template (unmodulated) space GM, WM and CSF segmentations are written to disk.
