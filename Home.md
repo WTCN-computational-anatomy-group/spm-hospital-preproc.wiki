@@ -1,5 +1,11 @@
 # Patient Preprocessing
 
+[Overview](#overview)
+[Dependencies](#dependencies)
+[Installation](#installation)
+[Usage](#usage)
+[More](#more)
+
 ## Overview
 
 This is MATLAB code for various neuroimaging preprocessing operations (registration, reslicing, denoising, segmentation, etc.), which was originally intended for processing routine clinical data (hence the name).<sup>[1](#ref1)</sup> It takes as input nifti files (as .nii or .nii.gz) and produces copies of this data to which the requested preprocessing steps are applied. It additionally handles image data with paired label masks (e.g., a T1w MRI and a tumour mask (or multiple classes)), and makes sure that the resulting preprocessed data is consistent. These [example use cases](example-use-cases) could be run as is, or be inspiration for more complicated preprocessing tasks. For more information, please refer to the [detailed pipeline](Detailed-Pipeline) description.
@@ -70,21 +76,8 @@ opt.coreg.ref = 3;
 ```
 With the `paths` argument above, this will `opt` argument will enable coregistration and use the FLAIR image as the reference.
 
-Here is a complete description of the [options structure](Options-Structure).
+For other options, please refer to the full description of the [options structure](Options-Structure).
 
-## References
-
-1. <a name="ref1"></a>Brudfors, M. (2020). 
-Generative Models for Preprocessing of Hospital Brain Scans.
-Doctoral dissertation, UCL (University College London).
-
-1. <a name="ref2"></a>Brudfors M, Balbastre Y, Nachev P, Ashburner J.
-MRI Super-Resolution Using Multi-channel Total Variation.
-In Annual Conference on Medical Image Understanding and Analysis
-2018 Jul 9 (pp. 217-228). Springer, Cham.    
-
-## License
-
-This software is released under the [GNU General Public License version 3](LICENSE) (GPL v3). As a result, you may copy, distribute and modify the software as long as you track changes/dates in source files. Any modifications to or software including (via compiler) GPL-licensed code must also be made available under the GPL along with build & install instructions.
-
-[TL;DR: GPL v3](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3))
+## More
+* [References](References)
+* [License](License)
