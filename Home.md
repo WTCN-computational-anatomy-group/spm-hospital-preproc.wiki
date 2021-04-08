@@ -46,7 +46,7 @@ out.mat       - Orientation matrices to go back to native space
 
 Input can be a single image paths, a cell array of image paths, or two cell arrays of corresponding base image paths and label image paths.
 
-Example:
+#### Example
 ```
 paths = { ...
          {'/data/rawdata/sub-001/ses-001/anat/sub-001_ses-001_T1w.nii', ...
@@ -61,7 +61,9 @@ Note that the the base images in `paths{1}` and the label images in `paths{2}` h
 
 ### Opt argument
 
-Preprocessing options are entered as a MATLAB structure. Steps are selected in the `opt.do` field, and further options for each step are specified in their own fields. For example:
+Preprocessing options are entered as a MATLAB structure. Steps are selected in the `opt.do` field, and further options for each step are specified in their own fields.
+
+#### Example
 ```
 opt.do.coreg = true;
 opt.coreg.ref = 3;
