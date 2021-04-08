@@ -4,6 +4,7 @@ The processing steps and their order are described below. Some steps are always 
    1. Create output directory.
    1. Copy images (to avoid overwriting originals).
    1. Collapse labels.
+      * Combinations of label values can be combined using `opt.labels.part` as described [here](Options-Structure#set-up-options).
 1. **Erode**
    * Remove a few of the outer voxels.
 1. **Reset origin**
