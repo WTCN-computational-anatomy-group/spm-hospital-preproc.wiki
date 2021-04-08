@@ -1,8 +1,9 @@
 The processing steps and their order are described below. Some steps are always performed. Optional steps are marked in **bold**.
 
 1. Set-up steps
-   1. Create output directory
-   1. Copy images (to avoid overwriting originals)
+   1. Create output directory.
+   1. Copy images (to avoid overwriting originals).
+   1. If images are compressed (`.nii.gz`) then uncompress them.
    1. **Collapse labels**
       * Combine labels as specified in `opt.labels.part`, described [here](Options-Structure#set-up-options).
       * Can be used to select a subset of labels (e.g. if the input label image has voxels 1 = umbra and 2 = penumbra, you may wish to use only label 1 for cost function masking in the segmentation step).
@@ -53,6 +54,6 @@ The processing steps and their order are described below. Some steps are always 
 1. Output steps
    1. Assign created filenames to output variable.
    1. **Save images in native space**
-   1. If original images were compressed (.nii.gz) then compress the output.
+   1. If original images were compressed (`.nii.gz`) then compress the output.
    1. **Write MAT**
       * Save the orientation matrix as a MATLAB .mat file.
