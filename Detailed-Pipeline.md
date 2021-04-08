@@ -42,7 +42,7 @@ The processing steps and their order are described below. Some steps are always 
 1. **Intensity normalisation**
    * Normalise image intensities using the range in `opt.int_norm.rng`.
 1. **Write 2D version**
-1. Tidy up output
+1. Output steps
    1. Assign created filenames to output variable.
    1. **Save images in native space**
    1. If original images were compressed (.nii.gz) then compress the output.
