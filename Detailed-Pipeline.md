@@ -1,9 +1,9 @@
 The processing steps and their order are described below. Some steps are always performed. Optional steps are marked in **bold**.
 
 1. Set-up steps
-   1. Create output directory.
-   1. Copy images (to avoid overwriting originals).
-   1. Collapse labels.
+   1. Create output directory
+   1. Copy images (to avoid overwriting originals)
+   1. **Collapse labels**
       * Combinations of label values can be combined using `opt.labels.part` as described [here](Options-Structure#set-up-options).
 1. **Erode**
    * Remove a few of the outer voxels.
@@ -26,6 +26,8 @@ The processing steps and their order are described below. Some steps are always 
    1. OR **reslice**
       * Make images the same dimensions by reslicing, using a selected image as reference.
       * If a specific voxel size is set (`opt.vx.size`), resize the images to this.
+   1. OR **do neither**
+      * Images will remain unmodified from previous step
 1. **SPM BB**
    * Crop to SPM12 bounding box.
    * Use specified voxel size if `opt.vx.size` is set.
