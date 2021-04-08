@@ -6,7 +6,7 @@
 
 ## 1. Multi-channel MRI segmentation
 
-This MATLAB snippet takes as input MR images of multiple sequences and produces images that have been co-registered and resliced. These images are then segmented using the SPM12 unified segmentation routine and native+template (unmodulated) space GM, WM and CSF segmentations are written to disk.
+This MATLAB snippet takes as input MR images of multiple sequences and produces images that have been co-registered and resliced. These images are then segmented using the SPM12 unified segmentation routine and native + template (unmodulated) space GM, WM and CSF segmentations are written to disk.
 ```
 % Paths to multi-channel images
 paths = {'MRI_T1w.nii', 'MRI_T2w.nii', 'MRI_PDw.nii'};
@@ -49,7 +49,7 @@ RunPreproc(paths, opt);
 
 ## 3. MRI denoising (requires spm_superres)
 
-This MATLAB snippet takes as input an MR image and applies a total variation denoising routine to it.<sup>[2](home#ref2)</sup>
+This MATLAB snippet takes as input an MR image and applies a total variation denoising routine to it.<sup>[2](References#ref2)</sup>
 ```
 % Path to noisy MRI
 paths = 'MRI.nii';
@@ -65,7 +65,7 @@ RunPreproc(paths, opt);
 
 ## 4. Multi-channel MRI super-resolution (requires spm_superres)
 
-This MATLAB snippet takes as input thick-sliced, multi-channel MR images and applies a super-resolution routine to it;<sup>[2](home#ref2)</sup> producing 1 mm isotropic images on the same grid.
+This MATLAB snippet takes as input thick-sliced, multi-channel MR images and applies a super-resolution routine to it;<sup>[2](References#ref2)</sup> producing 1 mm isotropic images on the same grid.
 ```
 % Paths to thick-sliced MRIs
 paths = {'MRI_T1w.nii', 'MRI_T2w.nii', 'MRI_PDw.nii'};
