@@ -8,7 +8,7 @@
 
 ## Overview
 
-This is MATLAB code for various neuroimaging preprocessing operations (registration, reslicing, denoising, segmentation, etc.), which was originally intended for processing routine clinical data (hence the name).<sup>[1](#ref1)</sup> It takes as input nifti files (as .nii or .nii.gz) and produces copies of this data to which the requested preprocessing steps are applied. It additionally handles image data with paired label masks (e.g., a T1w MRI and a tumour mask (or multiple classes)), and makes sure that the resulting preprocessed data is consistent. These [example use cases](example-use-cases) could be run as is, or be inspiration for more complicated preprocessing tasks. For more information, please refer to the [detailed pipeline](Detailed-Pipeline) description.
+This is MATLAB code for various neuroimaging preprocessing operations (registration, reslicing, denoising, segmentation, etc.), which was originally intended for processing routine clinical data (hence the name).<sup>[1](References#ref1)</sup> It takes as input nifti files (as .nii or .nii.gz) and produces copies of this data to which the requested preprocessing steps are applied. It additionally handles image data with paired label masks (e.g., a T1w MRI and a tumour mask (or multiple classes)), and makes sure that the resulting preprocessed data is consistent. These [example use cases](example-use-cases) could be run as is, or be inspiration for more complicated preprocessing tasks. For more information, please refer to the [detailed pipeline](Detailed-Pipeline) description.
 
 ## Dependencies
 
