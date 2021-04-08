@@ -1,10 +1,10 @@
 # Patient Preprocessing
 
-[Overview](#overview)
-[Dependencies](#dependencies)
-[Installation](#installation)
-[Usage](#usage)
-[More](#more)
+1. [Overview](#overview)
+1. [Dependencies](#dependencies)
+1. [Installation](#installation)
+1. [Usage](#usage)
+1. [More](#more)
 
 ## Overview
 
