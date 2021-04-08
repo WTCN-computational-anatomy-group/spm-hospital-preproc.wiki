@@ -2,7 +2,7 @@
 
 The `RunPreproc` function takes two arguments: `paths`, a cell array that specifies the input image filenames, and `opt`, a structure that specifies the options. The fields of the `opt` structure are detailed here.
 
-## General options
+## Set-up options
 
 |Option|Type|Description|Notes|
 |---|---|---|---|
