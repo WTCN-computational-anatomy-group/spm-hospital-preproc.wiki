@@ -4,7 +4,9 @@ The processing steps and their order are described below. Some steps are always 
    1. Create output directory
    1. Copy images (to avoid overwriting originals)
    1. **Collapse labels**
-      * Combinations of label values can be combined using `opt.labels.part` as described [here](Options-Structure#set-up-options).
+      * Combine labels as specified in `opt.labels.part`, described [here](Options-Structure#set-up-options).
+      * Can be used to select a subset of labels (e.g. if the input label image has voxels 1 = umbra and 2 = penumbra, you may wish to use only label 1 for cost function masking in the segmentation step).
+      * Can be used to group combinations of labels.
 1. **Erode**
    * Remove a few of the outer voxels.
 1. **Reset origin**
@@ -34,6 +36,9 @@ The processing steps and their order are described below. Some steps are always 
 1. If `paths` specifies label images, reslice these.
 1. **Segment**
    * Run SPM12 unified segmentation.
+   * Combines multi-channel data. All images must be in the same space.
+   * Can output deformation fields for precise non-linear warp to MNI space.
+   * Can use cost function masking, e.g. to exclude tumour voxels from the estimation of the warp to MNI space.
 1. **BF corr**
    * Apply bias field correction (requires segmentation).
 1. **Skull strip**
