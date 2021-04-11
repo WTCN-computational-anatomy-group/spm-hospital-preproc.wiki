@@ -7,7 +7,7 @@
 ## 1. Multi-channel MRI segmentation
 
 This MATLAB snippet takes as input MR images of multiple sequences and produces images that have been co-registered and resliced. These images are then segmented using the SPM12 unified segmentation routine and native + template (unmodulated) space GM, WM and CSF segmentations are written to disk.
-```
+```matlab
 % Paths to multi-channel images
 paths = {'MRI_T1w.nii', 'MRI_T2w.nii', 'MRI_PDw.nii'};
 
@@ -29,7 +29,7 @@ RunPreproc(paths, opt);
 ## 2. Image with label mask
 
 This MATLAB snippet takes as input an image and a label mask (both as niftis) and produces images that have been: rigidly realigned (to MNI space), cropped of neck and air data, made to have 2 mm isotropic voxel size, and made to have the same field-of-view as the SPM12 atlas. This code could be run on, for example, multiple subjects' images to produce input to some machine learning model.
-```
+```matlab
 % Path to image and labels
 paths = {{'img.nii'}, {'labels.nii'}};
 
@@ -50,7 +50,7 @@ RunPreproc(paths, opt);
 ## 3. MRI denoising (requires spm_superres)
 
 This MATLAB snippet takes as input an MR image and applies a total variation denoising routine to it.<sup>[2](References#ref2)</sup>
-```
+```matlab
 % Path to noisy MRI
 paths = 'MRI.nii';
 
@@ -66,7 +66,7 @@ RunPreproc(paths, opt);
 ## 4. Multi-channel MRI super-resolution (requires spm_superres)
 
 This MATLAB snippet takes as input thick-sliced, multi-channel MR images and applies a super-resolution routine to it;<sup>[2](References#ref2)</sup> producing 1 mm isotropic images on the same grid.
-```
+```matlab
 % Paths to thick-sliced MRIs
 paths = {'MRI_T1w.nii', 'MRI_T2w.nii', 'MRI_PDw.nii'};
 
@@ -82,7 +82,7 @@ RunPreproc(paths, opt);
 ## 5. Changing the voxel size of a bunch of images
 
 This MATLAB snippet simply changes the voxel size of multiple image volumes (e.g., MRIs or tissue segmentations), assumed to be located in the same folder. The interpolation order can be changed, here nearest neigbour is used.
-```
+```matlab
 % Path to images
 dir_data = '/path/to/folder/with/images'; % Directory with images
 ext      = '.nii';                        % File extension of images
