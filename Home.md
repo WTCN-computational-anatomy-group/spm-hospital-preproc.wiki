@@ -12,7 +12,7 @@ This is MATLAB code for various neuroimaging preprocessing operations (registrat
 
 ## Dependencies
 
-The algorithm requires that the following package is on the MATLAB path:
+The algorithm requires that the following package is on the MATLAB path (see the `addpath` command):
 * **SPM12:** Download from https://www.fil.ion.ucl.ac.uk/spm/software/spm12.
 * **spm_superres:** Download/clone from https://github.com/brudfors/spm_superres (if you want to use the denoising or super-resolution options).
 
@@ -22,7 +22,7 @@ Download and unpack the .zip file and add the location to your MATLAB path.
 
 ## Usage
 
-```
+```matlab
 out = RunPreproc(paths,opt)
 
 INPUT
@@ -53,7 +53,7 @@ out.mat       - Orientation matrices to go back to native space
 Input can be a single image paths, a cell array of image paths, or two cell arrays of corresponding base image paths and label image paths.
 
 #### Example
-```
+```matlab
 paths = { ...
          {'/data/rawdata/sub-001/ses-001/anat/sub-001_ses-001_T1w.nii', ...
           '/data/rawdata/sub-001/ses-001/anat/sub-001_ses-001_T2w.nii', ...
@@ -63,18 +63,28 @@ paths = { ...
           '/data/derivatives/lesions/sub-001/ses-001/anat/sub-001_ses-001_desc-FLAIR_label-lesion_mask.nii'} ...
          };
 ```
-Note that the the base images in `paths{1}` and the label images in `paths{2}` have to be in same order. Later on, if you need to specify a reference image, you will use the index. So if you wanted the other images to be coregsitered to the FLAIR image you would specify reference 3.
+Note that the the base images in `paths{1}` and the label images in `paths{2}` have to be in same order. Later on, if you need to specify a reference image, you will use the index. So if you wanted the other images to be co-registered to the FLAIR image you would specify reference 3. You could also have a label image for just one of the base images, e.g., the FLAIR:
+```matlab
+paths = { ...
+         {'/data/rawdata/sub-001/ses-001/anat/sub-001_ses-001_T1w.nii', ...
+          '/data/rawdata/sub-001/ses-001/anat/sub-001_ses-001_T2w.nii', ...
+          '/data/rawdata/sub-001/ses-001/anat/sub-001_ses-001_FLAIR.nii'}, ...
+         {'', ...
+          '/data/derivatives/lesions/sub-001/ses-001/anat/sub-001_ses-001_desc-T2w_label-lesion_mask.nii', ...
+          ''} ...
+         };
+```
 
 ### Opt argument
 
 Preprocessing options are entered as a MATLAB structure. Steps are selected in the `opt.do` field, and further options for each step are specified in their own fields.
 
 #### Example
-```
-opt.do.coreg = true;
+```matlab
+opt.do.coreg  = true;
 opt.coreg.ref = 3;
 ```
-With the `paths` argument above, this will `opt` argument will enable coregistration and use the FLAIR image as the reference.
+With the `paths` argument above, this `opt` argument will enable coregistration and use the FLAIR image as the reference.
 
 For other options, please refer to the full description of the [options structure](Options-Structure).
 
