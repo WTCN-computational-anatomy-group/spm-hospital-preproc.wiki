@@ -48,7 +48,7 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 |Option|Type|Description|Notes|
 |---|---|---|---|
 |`opt.do.coreg`|Boolean|Enable coregistration| Uses Normalised Mutual Information (NMI)|
-|`opt.coreg.ref`|integer|Reference image|Default: `1`. Which of the images acts as target for the others? Specify index in cell array ‘paths{1}’.|
+|`opt.coreg.ref`|integer|Reference image|Default: `1`. Which of the images acts as target for the others? Specify index in cell array `paths{1}`.|
 
 ## Denoising
 
@@ -121,7 +121,7 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 |Option|Type|Description|Notes|
 |---|---|---|---|
 |`opt.do.normalise`|Boolean|Enable writing normalised images|
-|`opt.normalise.vox`|integer or column vector (3)|Specify voxel size|If integer, outputs cubic voxels this size. If row vector uses these dimensions. Default from SPM (usually [2 2 2]).|
+|`opt.normalise.vox`|integer or column vector (3)|Specify voxel size|If integer, outputs cubic voxels this size. If row vector uses these dimensions. Default from SPM (usually `[2 2 2]`).|
 
 ## Intensity normalisation
 
