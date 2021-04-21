@@ -6,8 +6,8 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 
 |Option|Type|Description|Notes|
 |---|---|---|---|
-|`opt.dir_out`|string|Output directory|Default = 'output'. Files in ‘path’ are copied to the output directory. Files ending ‘.gz’ are gunzipped (in which case outputs will be gzipped). Regular images are written int16. If label images are specified, these are checked so that values are <= 255 and written `uint8`.|
-|`opt.prefix`|string|Filename prefix|Default = `'pp_'`. Added to filenames during initial copy.|
+|`opt.dir_out`|string|Output directory|Default: `'output'`. Files in ‘path’ are copied to the output directory. Files ending ‘.gz’ are gunzipped (in which case outputs will be gzipped). Regular images are written int16. If label images are specified, these are checked so that values are <= 255 and written `uint8`.|
+|`opt.prefix`|string|Filename prefix|Default: `'pp_'`. Added to filenames during initial copy.|
 |`opt.labels.part`|multi|Values to use to collapse labels.|First, rounds label image values. Next, if `part` is a string, binarises label values to zero and nonzero. If `part` is a vector, assigns sequential values to voxels with each value in the vector. If `part` is a cell array, assigns sequential labels to voxels with any of the values in each cell.|
 
 ## Erode
