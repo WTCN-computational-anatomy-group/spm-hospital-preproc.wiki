@@ -122,6 +122,7 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 |---|---|---|---|
 |`opt.do.normalise`|Boolean|Enable writing normalised images|
 |`opt.normalise.vox`|integer or column vector (3)|Specify voxel size|If integer, outputs cubic voxels this size. If row vector uses these dimensions. Default from SPM (usually `[2 2 2]`).|
+|`opt.normalise.deg`|integer|Interpolation order|Default: spm_get_defaults('normalise.write.interp'). 0 = nearest neighbour. 1 = trilinear. >=2 gives degree of B-spline.|
 
 ## Intensity normalisation
 
