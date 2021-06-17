@@ -85,6 +85,7 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 |Option|Type|Description|Notes|
 |---|---|---|---|
 |`opt.do.bb_spm`|Boolean|Make image have same bounding-box as default SPM12 template|Requires realignment to MNI.|
+|`opt.bb.dim`|[integer,integer,integer]|Output dimensions after applying bounding-box|By default the atlas dimensions will be used|
 
 ## Unified segmentation
 
