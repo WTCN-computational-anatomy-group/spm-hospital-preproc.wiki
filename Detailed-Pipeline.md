@@ -12,6 +12,7 @@ The processing steps and their order are described below. Some steps are always 
    * Remove a few of the outer voxels.
 1. **Reset origin**
    * Important for CT.
+   * Also resize voxels if `opt.do.vx` is set.
 1. **Realign to MNI space**
 1. **Reorient**
    * Reslice so that image data is in world space.
@@ -28,12 +29,14 @@ The processing steps and their order are described below. Some steps are always 
       * Always followed by another coregistration step.
    1. OR **reslice**
       * Make images the same dimensions by reslicing, using a selected image as reference.
-      * If a specific voxel size is set (`opt.vx.size`), resize the images to this.
-   1. OR **do neither**
-      * Images will remain unmodified from previous step
+      * Also resize voxels if `opt.do.vx` is set.
+   1. OR **resize voxels**
+      * If neither resetting origin nor applying bounding box
+   1. OR do nothing.
 1. **SPM BB**
    * Crop to SPM12 bounding box.
-   * Use specified voxel size if `opt.vx.size` is set.
+   * Use custom dimensions if specified.
+   * Also resize voxels if `opt.do.vx` is set.
 1. If `paths` specifies label images, reslice these.
 1. **Segment**
    * Run SPM12 unified segmentation.
