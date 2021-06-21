@@ -28,7 +28,7 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 |Option|Type|Description|Notes|
 |---|---|---|---|
 |`opt.do.real_mni`|Boolean|Enable realignment|
-|`opt.realign2mni.rigid`|Boolean|Make realignment rigid|Default: `false`.|
+|`opt.realign2mni.rigid`|Boolean|Make realignment rigid|Default: `true`.|
 
 ## Reslice to world space
 
