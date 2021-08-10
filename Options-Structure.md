@@ -76,7 +76,7 @@ The `RunPreproc` function takes two arguments: `paths`, a cell array that specif
 
 |Option|Type|Description|Notes|
 |---|---|---|---|
-|`opt.do.vx`|Boolean|Change voxel size|If super-resolution is disabled, change voxel size when resetting origin, applying bounding box, or in a separate step (see [detailed pipeline](../Detailed-Pipeline)).|
+|`opt.do.vx`|Boolean|Change voxel size|If super-resolution is disabled, change voxel size when resetting origin, applying bounding box, or in a separate step (see [detailed pipeline](Detailed-Pipeline)).|
 |`opt.vx.size`|number|Specify voxel size in mm.|Default: `1`.|
 |`opt.vx.deg`|integer|Interpolation order|Default: `1`. 0 = nearest neighbour. 1 = trilinear. >=2 gives degree of B-spline.|
 
